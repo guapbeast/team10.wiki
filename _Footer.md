@@ -1,1 +1,1 @@
-Welcome to the Team 10 Wiki page! Our team wants to work to improve our Computer Science skills and learn more while working on cool projects! 
+Welcome to the Team 10 Wiki page! Our team wants to work to improve our Computer Science skills and learn more while working on cool projects!  This trimester, we're working on PBLs and want to deliver the best possible product/experience, using all of the skills and knowledge that we've learned throughout AP Computer Science Principles, and AP Computer Science Advanced!
