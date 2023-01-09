@@ -1,0 +1,1 @@
+Welcome to the Team 10 Wiki page! Our team wants to work to improve our Computer Science skills and learn more while working on cool projects! 
