@@ -6,3 +6,4 @@ We want to create an intuitive, responsive design that allows users to explore d
 - Search feature that can be filtered by different categories
 - A recipe API
 - A map embed
+- Possibly feature reviews
