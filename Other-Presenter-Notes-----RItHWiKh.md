@@ -1,0 +1,1 @@
+The website for the first group presenting had everything visualized, and used images and diagrams to properly demonstrate the extent of their webpage.
