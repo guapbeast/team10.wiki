@@ -1,1 +1,1 @@
-The website for the first group presenting had everything visualized, and used images and diagrams to properly demonstrate the extent of their webpage.
+The website for the first group presenting had everything visualized, and used images and diagrams to properly demonstrate the extent of their webpage. The actual plan was easy to follow and was ordered and presented in a way that was legible and easy to understand.
