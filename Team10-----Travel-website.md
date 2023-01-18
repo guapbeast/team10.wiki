@@ -1,1 +1,1 @@
-Plan trip --> add stops, hotels, airport, transit, destination --> tells you how long it will take and the estimated cost. 
+Plan trip --> add stops, hotels, airport, transit, destination --> tells you how long it will take and the estimated cost. Pull the planned trip (i.e. "trip to Hawaii") into budgeting to get the cost.
